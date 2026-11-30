@@ -10,7 +10,8 @@
     "verification",
     "interrogate",
     "why",
-    "benchmark"
+    "benchmark",
+    "create-repo"
   ],
   "opencode_agents": [
     "rose",

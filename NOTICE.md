@@ -13,8 +13,10 @@ verification methods are adapted from Lauren Tan's pstack. Reference snapshot:
 
 No upstream scripts, dependencies, automatic updater, or moving snapshot ships.
 Rosestack's contract workflow is newly authored for the user's business-first API
-workflow. Broader licensing of newly authored material is left for the repository
-owner to choose; the upstream notice does not license the entire repository.
+workflow. The `create-repo` skill was locally authored and imported from the
+existing OpenCode configuration, with host-specific coordination adapted for
+the portable core. Broader licensing of newly authored material is left for the
+repository owner to choose; the upstream notice does not license the entire repository.
 
 Intentional differences:
 
