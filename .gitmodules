@@ -1,0 +1,3 @@
+[submodule "skills/icm"]
+	path = skills/icm
+	url = git@github.com:Siegema/icm-architect.git
