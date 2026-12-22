@@ -18,6 +18,7 @@ first adapter. Nothing here changes your default agent automatically.
 | `interrogate` | Challenge designs and changes without silently fixing them. |
 | `why` | Investigate the evidence behind decisions without inventing history. |
 | `benchmark` | Audit performance claims and plan comparable measurements. |
+| `create-repo` | Safely bootstrap a new local repository and, when explicitly authorized, publish it to GitHub. |
 
 Start a feature with `contract`. Use only the other skills the task needs.
 Small edits do not need an arena or a full architectural exercise.
@@ -100,6 +101,8 @@ The pstack-derived methods have been adapted rather than copied wholesale. See
 
 Status: the combined 10 methods were discovered through global OpenCode links,
 and `why` was smoke-loaded through the native skill tool. Structural and installer
-checks pass. Agent reasoning evaluations and optional adapter-agent execution
-remain unverified. The optional Design agents have not been runtime or browser
-evaluated; registration does not prove good designs or effective semantic isolation.
+checks pass. The newly imported `create-repo` skill has not been verified through
+native discovery or behavior evaluation. Agent reasoning evaluations and optional
+adapter-agent execution remain unverified. The optional Design agents have not
+been runtime or browser evaluated; registration does not prove good designs or
+effective semantic isolation.
