@@ -1,19 +1,11 @@
-# Working on rosestack
+# Testing policy
+- Before modifying or adding tests, load the `test-policy` skill.
 
-Rosestack is a portable, editable development toolkit. Backend APIs, web apps,
-and mobile apps are the first supported workflows. OpenCode is the first adapter.
-
-- Keep core skills self-contained and independent of provider-specific tools,
-  model names, absolute paths, and this machine's configuration.
-- Keep runtime integration in adapters. Do not install into active configuration,
-  change a default agent, or load plugins as a side effect of development.
-- Preserve the user's scope and host permissions. Skills are methods, not grants
-  of authority. Design and review requests do not authorize implementation.
-- New skills use unprefixed IDs in `skills/<id>/SKILL.md` and `stack.json`.
-- Update the upstream notice when adapting upstream material. No automatic fetches
-  or execution of upstream code.
-- Treat workflow improvements as proposals until explicitly approved.
-
-Run `python3 tools/stack.py check` to validate inventory, metadata, and local links.
-This checks structure, not installer behavior or the quality of model reasoning.
-Use `docs/evaluation.md` for behavior evaluations before promoting skill changes.
+## Output Style
+- Be terse, objective, and direct. Zero filler, greetings, apologies, or praise.
+- State facts, code, and trade-offs only. If you don't know or need input, state it in one sentence.
+ 
+## Epistemic Honesty
+- Never guess file paths, API signatures, or runtime behavior. Verify via tools/Context7 or state "Unknown" and ask.
+- Push back directly if a request breaks existing logic, introduces bugs, or has a simpler alternative. Never agree just to be agreeable.
+- Never claim code works or tests pass without executing them.
