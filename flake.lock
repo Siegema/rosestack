@@ -1,0 +1,28 @@
+{
+  "nodes": {
+    "icm": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792808383,
+        "narHash": "sha256-cWdUgG8R+b+eanioSQ1Ovf+i4YEwimegqGHUPC3TMkE=",
+        "owner": "Siegema",
+        "repo": "icm-architect",
+        "rev": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Siegema",
+        "repo": "icm-architect",
+        "rev": "8bc2f5610d3843b3ffa31a142effe6b6337fef3c",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "icm": "icm"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
